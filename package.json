@@ -1,0 +1,16 @@
+{
+  "name": "video-conf-monorepo",
+  "version": "1.0.0",
+  "private": true,
+  "workspaces": [
+    "packages/*"
+  ],
+  "scripts": {
+    "start:backend": "yarn workspace @monorepo/backend start",
+    "start:frontend": "yarn workspace @monorepo/frontend start",
+    "start:all": "concurrently \"yarn start:backend\" \"yarn start:frontend\""
+  },
+  "devDependencies": {
+    "concurrently": "^9.2.0"
+  }
+}

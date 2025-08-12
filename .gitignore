@@ -1,0 +1,38 @@
+# Зависимости Node.js
+node_modules/
+yarn-error.log
+yarn.lock
+
+# Артефакты сборки фронтенда
+packages/frontend/build/
+packages/frontend/dist/
+
+# Временные файлы и кэш
+.DS_Store
+*.log
+*.log.*
+
+# Локальные файлы окружения
+.env
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+
+# Файлы редакторов
+.vscode/
+.idea/
+
+# Кэш и временные файлы Yarn/NPM
+.pnp.js
+.pnp.cjs
+.pnp.loader.mjs
+.yarn/cache/
+.yarn/unplugged/
+.yarn/build-state.yml
+.yarn/install-state.gz
+package-lock.json
+npm-debug.log
+
+# Тестовые отчёты и покрытие
+coverage/
